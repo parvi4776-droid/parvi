@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product | INNOVÉ COUTURE</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.details{display:grid;grid-template-columns:1fr 1fr;gap:50px;padding:60px 8%;align-items:center}
+.details img{width:100%;height:600px;object-fit:cover}
+.info h2{font-size:36px;font-weight:400;margin:20px 0}
+.info p{line-height:2;color:#777}
+.info select{padding:13px;width:100%;margin:20px 0;border:1px solid #ccc}
+.info button{padding:16px 30px;background:#222;color:white;border:0;cursor:pointer;width:100%;margin-bottom:12px}
+@media(max-width:700px){.details{grid-template-columns:1fr}.details img{height:400px}}
+</style>
+</head>
+<body>
+<header>
+<h1>INNOVÉ COUTURE</h1>
+<nav>
+<a href="index.html">HOME</a>
+<a href="shop.html">SHOP</a>
+<a href="about.html">ABOUT</a>
+<a href="wishlist.html">WISHLIST</a>
+<a href="cart.html">CART</a>
+</nav>
+</header>
+
+<section class="details">
+<img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900" alt="Elegant blue dress">
+<div class="info">
+<p>INNOVÉ EXCLUSIVE COLLECTION</p>
+<h2>Elegant Blue Dress</h2>
+<h3>₹2,499</h3>
+<p>A beautiful statement piece designed for effortless elegance and timeless style.</p>
+<label for="size">Select Size</label>
+<select id="size">
+<option>Select your size</option>
+<option>XS</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+<button onclick="alert('Product added to cart!')">ADD TO CART</button>
+<button onclick="alert('Added to wishlist!')">ADD TO WISHLIST</button>
+<p>Free shipping on orders above ₹2,999.</p>
+</div>
+</section>
+
+<footer>
+<h2>INNOVÉ COUTURE</h2>
+<p>Elegance. Confidence. You.</p>
+</footer>
+</body>
+</html>
